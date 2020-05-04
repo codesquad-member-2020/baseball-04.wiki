@@ -17,7 +17,7 @@
 
 # 2.게임 진행 화면
 
-## [ 수비 ]
+### [ 수비 ]
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMTQ1/MDAxNTg4NTcxODkyOTU5.nLY8esaUAGSRTh5MTM3-AjYfEurpTP3fUvKRCNtT8ksg.hrBpMgxxu_bC08GSf7FO2XjK_rCNhpM1AMTM55mv90Ig.PNG.ehak3/2.png?type=w580)
 
@@ -56,7 +56,7 @@
 
 
 
-## [ 공격 ]
+### [ 공격 ]
 
 - 원정팀 선택 후 게임 시작 시 위와 같은 게임 진행 화면이 나타난다.
 - 게임 진행 화면은 주기적으로 최신 데이터로 업데이트
@@ -88,7 +88,6 @@
 - 팝업 영역 외 다른 곳을 클릭하면 상세 점수 팝업은 다시 슬라이드 되면서 사라짐
 - 팝업 영역 사라지면 게임 진행 화면은 다시 밝게 처리
 
-#### 
 
 # 4.선수 명단 팝업
 
