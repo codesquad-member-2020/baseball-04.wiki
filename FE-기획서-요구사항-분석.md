@@ -50,13 +50,11 @@
   - 다음 타자로 교체되면 지난 타자의 이름의 색깔이 변경되고 다른 내용들과 마찬가지로 함께 아래로 
   - 중계 영역 스크롤 가능, 지나간 내용 볼 수 있다. 
 
+### [ 공격 ]
 
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfNzEg/MDAxNTg4NTczNDgwMjAy.pV3f-6YG3tyy1Ulg__T0lOY8BXf6BpWclkikHGnR01Ag.51VUYkx0jO8ynlqH-7l_41jit0vNudPYl4bsOOCDrQog.PNG.ehak3/2.png?type=w580)
 
-
-
-### [ 공격 ]
 
 - 원정팀 선택 후 게임 시작 시 위와 같은 게임 진행 화면이 나타난다.
 - 게임 진행 화면은 주기적으로 최신 데이터로 업데이트
