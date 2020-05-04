@@ -1,4 +1,4 @@
-### 1.게임 첫 화면
+# 1.게임 첫 화면
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMjcw/MDAxNTg4NTcxODkyOTYw.g00etd3yEBJm2hDxJEKN0t8QjCW9M5sKcUlMhrIctz0g.-wgKcbNIMKVr0tNFlmEHOGZdYYNYotNjeK9Dy1YWlDIg.PNG.ehak3/1.png?type=w580)
 
@@ -15,9 +15,9 @@
 
 
 
-### 2.게임 진행 화면
+# 2.게임 진행 화면
 
-#### [ 수비 ]
+## [ 수비 ]
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMTQ1/MDAxNTg4NTcxODkyOTU5.nLY8esaUAGSRTh5MTM3-AjYfEurpTP3fUvKRCNtT8ksg.hrBpMgxxu_bC08GSf7FO2XjK_rCNhpM1AMTM55mv90Ig.PNG.ehak3/2.png?type=w580)
 
@@ -56,7 +56,7 @@
 
 
 
-#### [ 공격 ]
+## [ 공격 ]
 
 - 원정팀 선택 후 게임 시작 시 위와 같은 게임 진행 화면이 나타난다.
 - 게임 진행 화면은 주기적으로 최신 데이터로 업데이트
@@ -72,7 +72,7 @@
 
 
 
-### 3.상세 점수 팝업
+# 3.상세 점수 팝업
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMjMx/MDAxNTg4NTcxODkyOTM1.M94pqVDmX6m6HzhXp7Z7W_NQc6TSCkTgLoYIeQx-HJUg.LwdksSKFS6R1B9PGD4Fk_XSyH8BTRR5FqBeZ0DOKmtYg.PNG.ehak3/3.png?type=w580)
 
@@ -90,7 +90,7 @@
 
 #### 
 
-### 4.선수 명단 팝업
+# 4.선수 명단 팝업
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMjAy/MDAxNTg4NTcxODkyOTQw.CKG62iVuf4q8w9AFxFEN7cjn6SdwssQwRGWGLMfWy_cg.muHljSsV6-1y56QhWliDs8w97n5NJHdqWtDyf9LOFEog.PNG.ehak3/4.png?type=w580)
 
