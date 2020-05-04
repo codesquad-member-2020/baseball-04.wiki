@@ -1,3 +1,8 @@
+<details markdown="1">
+<summary>
+## 기획서 요구사항 정리
+</summary>
+
 # 1.게임 첫 화면
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMjcw/MDAxNTg4NTcxODkyOTYw.g00etd3yEBJm2hDxJEKN0t8QjCW9M5sKcUlMhrIctz0g.-wgKcbNIMKVr0tNFlmEHOGZdYYNYotNjeK9Dy1YWlDIg.PNG.ehak3/1.png?type=w580)
@@ -109,3 +114,5 @@
 - 하단에는 Totals 항목으로 전체 선수의 타석, 안타, 아웃 횟수를 합산해서 표시
 - 선수 명단 팝업이 뜰 때 게임 진행화면 어둡게 처리
 - 팝업 영역 외 다른 곳을 클릭하면 선수 명단 팝업은 슬라이드 되면서 아래로 사라지고, 게임 진행 화면은 다시 밝게 보여짐 
+
+</details>
