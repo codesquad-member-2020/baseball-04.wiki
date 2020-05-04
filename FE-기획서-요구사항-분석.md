@@ -15,6 +15,8 @@
 
 
 
+
+
 # 2.게임 진행 화면
 
 ### [ 수비 ]
@@ -70,6 +72,8 @@
 
 
 
+
+
 # 3.상세 점수 팝업
 
 ![](https://postfiles.pstatic.net/MjAyMDA1MDRfMjMx/MDAxNTg4NTcxODkyOTM1.M94pqVDmX6m6HzhXp7Z7W_NQc6TSCkTgLoYIeQx-HJUg.LwdksSKFS6R1B9PGD4Fk_XSyH8BTRR5FqBeZ0DOKmtYg.PNG.ehak3/3.png?type=w580)
@@ -85,6 +89,8 @@
 - 상세 점수 팝업이 뜰 때 게임 진행 화면은 어둡게 처리
 - 팝업 영역 외 다른 곳을 클릭하면 상세 점수 팝업은 다시 슬라이드 되면서 사라짐
 - 팝업 영역 사라지면 게임 진행 화면은 다시 밝게 처리
+
+
 
 
 # 4.선수 명단 팝업
