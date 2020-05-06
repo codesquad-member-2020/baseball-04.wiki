@@ -120,4 +120,4 @@
 
 </details>
 
-▶ [요구사항 Feature 단위 정리 스프레드시트](https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0)
+▶ [**요구사항 Feature 단위 정리 스프레드시트**](https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0)
