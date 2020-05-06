@@ -1,5 +1,8 @@
 ## 온라인 야구게임
 
+
+▶ [**요구사항 Feature 단위 정리 스프레드시트**](https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0)
+
 <details markdown="1">
 <summary>
 기획서 요구사항 내용 정리
@@ -119,5 +122,3 @@
 - 팝업 영역 외 다른 곳을 클릭하면 선수 명단 팝업은 슬라이드 되면서 아래로 사라지고, 게임 진행 화면은 다시 밝게 보여짐 
 
 </details>
-
-▶ [**요구사항 Feature 단위 정리 스프레드시트**](https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0)
