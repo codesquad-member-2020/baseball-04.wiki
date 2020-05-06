@@ -120,5 +120,4 @@
 
 </details>
 
-### 기획서 요구사항 스프레드 시트 이슈별로 정리
-https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0
+### [스프레드시트 이슈별 요구사항 정리](https://docs.google.com/spreadsheets/d/1t7h25WyfNYnkbhv6lIoLrdrdeowFeFBwVWVROR-xb_M/edit#gid=0)
